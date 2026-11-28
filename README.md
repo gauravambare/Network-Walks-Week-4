@@ -1,150 +1,177 @@
 🔐 Penetration Testing & Vulnerability Assessment
 
-Week 04 | Cybersecurity Training | NetworkWalks
+<p align="center">
+  <strong>Week 04 | Cybersecurity & Ethical Hacking Training</strong><br>
+  <strong>NetworkWalks | Batch B084</strong>
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Domain-Cybersecurity-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Focus-Penetration%20Testing-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Platform-Kali%20Linux-black?style=for-the-badge">
+</p>📌 Project Overview
 
-Welcome to my Week 04 cybersecurity project repository!
+This repository documents my Week 04 hands-on project in Penetration Testing and Vulnerability Assessment, completed as part of my ongoing Cybersecurity and Ethical Hacking training with NetworkWalks.
 
-This project focuses on Penetration Testing and Vulnerability Assessment of the Mediroza General Hospital lab environment as part of my ongoing Cybersecurity and Ethical Hacking training with NetworkWalks.
+The project involved assessing the security of the Mediroza General Hospital lab environment to identify potential vulnerabilities, investigate application security weaknesses, examine exposed directories, and analyse database exposure.
 
-The assessment involved network reconnaissance, port scanning, web application security testing, password auditing, and identifying potential sensitive data exposure.
+The assessment provided practical experience in understanding how security misconfigurations and application vulnerabilities can affect the confidentiality and integrity of sensitive information.
 
----
-
-🎯 Project Objectives
+🎯 Objectives
 
 - Perform domain reconnaissance and information gathering.
-- Identify open ports and running services.
-- Assess web application authentication security.
-- Investigate SQL injection vulnerabilities in the authorised lab environment.
-- Examine exposed directories and database backups.
-- Analyse potential security risks.
-- Prepare a penetration testing report with remediation recommendations.
+- Identify open ports and running network services.
+- Examine web application authentication mechanisms.
+- Identify SQL injection vulnerabilities in the authorised lab environment.
+- Investigate exposed directories and database backups.
+- Perform PDF password auditing.
+- Evaluate security risks and document findings.
+- Recommend appropriate security improvements.
 
-🛠️ Tools & Technologies Used
+🛠️ Tools & Technologies
 
-Tool| Purpose
-Kali Linux| Cybersecurity testing environment
+Tool| Application
+Kali Linux| Security testing environment
 WHOIS| Domain information gathering
 WhatWeb| Website technology identification
 Nslookup| DNS lookup
-cURL| HTTP response header analysis
+cURL| HTTP header analysis
 Wafw00f| WAF detection
 DNSRecon| DNS enumeration
-Nmap / Zenmap| Network and port scanning
+Nmap| Network and port scanning
+Zenmap| Graphical network scanning
 John the Ripper| Password auditing
 PDF Hash Extractor| PDF hash extraction
-Web Browser| Web application assessment
 
----
-
-🔍 Activities Performed
+🔍 Methodology & Activities
 
 1. Reconnaissance & Footprinting
 
-- Collected domain registration information.
-- Identified website technologies.
-- Performed DNS enumeration.
-- Analysed HTTP response headers.
-- Investigated potential web application firewall protection.
+- Performed WHOIS lookups.
+- Identified website technologies using WhatWeb.
+- Conducted DNS enumeration.
+- Analysed HTTP response headers using cURL.
+- Investigated potential WAF protection.
 
-2. Network Scanning
+2. Network Scanning & Discovery
 
 - Resolved the target IP address.
-- Performed network scanning using Nmap and Zenmap.
+- Performed network scanning using Nmap/Zenmap.
 - Identified open ports and running services.
+- Examined potential entry points for further assessment.
 
 3. Web Application Security Assessment
 
-- Examined the patient portal authentication mechanism.
-- Identified an SQL injection vulnerability in the authorised lab environment.
-- Investigated potential exposure of confidential patient reports.
+- Examined the Patient Portal.
+- Identified an SQL injection weakness during the authorised lab exercise.
+- Investigated potential exposure of laboratory reports.
 
-4. Password Auditing
+4. Password Security & Auditing
 
-- Extracted password hashes from encrypted PDF files.
-- Explored password recovery using John the Ripper.
-- Examined password security weaknesses.
+- Extracted hashes from encrypted PDF documents.
+- Explored password auditing techniques.
+- Used John the Ripper and password wordlists in the lab exercise.
 
 5. Database Exposure Analysis
 
-- Inspected the website's "robots.txt" file.
-- Investigated an accessible directory listing.
-- Identified an exposed SQL database backup.
+- Examined the website's "robots.txt" file.
+- Investigated the exposed "/old/" directory.
+- Identified an accessible SQL database backup.
 - Examined employee and shareholder database information.
 
 6. Risk Assessment & Reporting
 
-- Documented identified vulnerabilities.
-- Evaluated likelihood and potential impact.
+- Documented identified security weaknesses.
+- Evaluated potential impact and likelihood.
 - Prepared security recommendations.
+- Compiled the final penetration testing report.
 
----
+⚠️ Key Findings
 
-⚠️ Key Security Findings
+#| Identified Vulnerability| Likelihood| Impact
+1| Patient Portal SQL Injection| High| Critical
+2| Insufficient Authentication Controls| High| Critical
+3| Exposed Directory Information| High| Medium
+4| Public Directory Listing| High| High
+5| Exposed Database Backup| High| High
+6| Potential Staff Account Information Exposure| Medium| High
 
-Vulnerability| Likelihood| Risk
-Patient Portal SQL Injection| High| Critical
-Insufficient Authentication Controls| High| Critical
-Exposed Directory Information| High| Medium
-Public Directory Listing| High| High
-Exposed Database Backup| High| High
-Potential Staff Account Information Exposure| Medium| High
-
-Risk classifications are based on the findings documented in the assessment report.
-
----
+Risk ratings are based on the assessment documented in the project report.
 
 🛡️ Security Recommendations
 
-1. Implement parameterised SQL queries.
+1. Implement parameterised SQL queries to prevent SQL injection.
 2. Apply proper server-side input validation.
 3. Strengthen authentication and access controls.
 4. Disable public directory browsing.
-5. Remove database backups from public directories.
+5. Remove database backups from publicly accessible directories.
 6. Store sensitive backups outside the public web root.
-7. Monitor server access logs.
-8. Protect confidential information through encryption and appropriate access controls.
+7. Monitor server logs for suspicious access.
+8. Implement appropriate encryption and access restrictions for confidential information.
 
 ---
 
-📸 Project Screenshots
+📸 Project Evidence & Screenshots
 
-Assessment screenshots are organised in the "Screenshots/" directory.
+The following screenshots document the activities performed during the assessment.
 
-Evidence categories:
+1. Patient Portal – Laboratory Reports
 
-- Patient portal and laboratory report assessment.
-- PDF report and file exposure investigation.
-- SQL database backup analysis.
-- Employee and shareholder data exposure assessment.
+"Patient Laboratory Reports" (Screenshots/patient1.png)
 
-Sensitive information must be redacted before any screenshots are published publicly.
+2. Patient Report – Evidence 01
 
-📄 Project Report
+"Patient Report 1" (Screenshots/patient2.png)
 
-The complete eight-page penetration testing report is available here:
+3. Patient Report – Evidence 02
 
-📥 "View Penetration Testing Report (PDF)" (Penetration_Testing_Report.pdf)
+"Patient Report 2" (Screenshots/patient3.png)
+
+4. Exposed Directory Listing
+
+"Directory Listing" (Screenshots/pdf_files.png)
+
+5. Shareholder Database Information
+
+"Shareholder Database" (Screenshots/shareholders.png)
+
+6. SQL Database Backup Analysis
+
+"SQL Database" (Screenshots/sql_db.png)
+
+7. Employee Database Information
+
+"Employee Database" (Screenshots/staff.png)
 
 ---
+
+📄 Final Project Report
+
+The complete penetration testing report includes:
+
+- Project introduction and scope
+- Tools and methodologies
+- Activities performed across the assessment milestones
+- Risk analysis
+- Security recommendations
+- Evidence collected
+
+📥 "View Complete Penetration Testing Report (PDF)" (Penetration_Testing_Report.pdf)
 
 📚 Key Learning Outcomes
 
-- Practical experience with Kali Linux.
-- Understanding domain reconnaissance and DNS enumeration.
-- Learning network scanning and service discovery.
-- Understanding SQL injection and authentication weaknesses.
-- Exploring password auditing techniques.
-- Identifying exposed directories and database backups.
-- Developing vulnerability assessment and reporting skills.
+Through this hands-on assessment, I gained practical exposure to:
 
----
+- Network reconnaissance and DNS enumeration.
+- Network scanning and service discovery.
+- Web application security testing.
+- SQL injection and authentication weaknesses.
+- Password hash extraction and auditing.
+- Database exposure investigation.
+- Vulnerability assessment and risk analysis.
+- Professional penetration testing documentation.
 
 🙏 Acknowledgement
 
-Special thanks to NetworkWalks and Waqas Karim (CCIE) for providing the learning environment, practical exposure, and guidance throughout this cybersecurity training.
-
----
+Special thanks to NetworkWalks and Waqas Karim (CCIE) for providing the learning environment, practical exposure, and valuable guidance throughout this cybersecurity training.
 
 👨‍💻 Author
 
@@ -152,15 +179,15 @@ Gaurav Ambare
 
 - Program: Cybersecurity Training – NetworkWalks
 - Batch: B084-Networkwalks
-- Week: 04
+- Project: Week 04 – Penetration Testing
 - Modules: M1 – Initial Access | M2 – Data Extraction | M3 – Attack | M4 – Pentest Report
 
-🔗 "Connect with me on LinkedIn" (https://www.linkedin.com/in/gaurav-ambare-bb20a7321/)
+🔗 LinkedIn: "Connect with me" (https://www.linkedin.com/in/gaurav-ambare-bb20a7321/)
 
 ---
 
 ⚖️ Disclaimer
 
-This project was conducted for educational purposes within the scope of the assigned exercise. Testing was reported as authorised. The findings represent observations made during the assessment and do not guarantee that all vulnerabilities have been identified.
+This project was conducted for educational purposes within the scope of the assigned exercise. Testing was reported as authorised. The findings represent observations made during the assessment and are not a guarantee that all vulnerabilities have been identified.
 
-Learning. Testing. Securing. 🔐
+Learn • Analyse • Assess • Secure 🔐
