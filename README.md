@@ -109,37 +109,39 @@ Risk ratings are based on the assessment documented in the project report.
 
 ---
 
-📸 Project Evidence & Screenshots
 
-The following screenshots document the activities performed during the assessment.
+## 📸 Project Evidence & Screenshots
 
-1. Patient Portal – Laboratory Reports
+The following screenshots document the practical activities performed during the assessment.
 
-"Patient Laboratory Reports" (Screenshots/patient1.png)
+### 1. Patient Portal – Laboratory Reports
 
-2. Patient Report – Evidence 01
+![Patient Laboratory Reports](./Screenshots/patient1.png)
 
-"Patient Report 1" (Screenshots/patient2.png)
+### 2. Patient Report – Evidence 01
 
-3. Patient Report – Evidence 02
+![Patient Report 1](./Screenshots/patient2.png)
 
-"Patient Report 2" (Screenshots/patient3.png)
+### 3. Patient Report – Evidence 02
 
-4. Exposed Directory Listing
+![Patient Report 2](./Screenshots/patient3.png)
 
-"Directory Listing" (Screenshots/pdf_files.png)
+### 4. Exposed Directory Listing
 
-5. Shareholder Database Information
+![Directory Listing](./Screenshots/pdf_files.png)
 
-"Shareholder Database" (Screenshots/shareholders.png)
+### 5. Shareholder Database Analysis
 
-6. SQL Database Backup Analysis
+![Shareholder Database](./Screenshots/shareholders.png)
 
-"SQL Database" (Screenshots/sql_db.png)
+### 6. SQL Database Backup Analysis
 
-7. Employee Database Information
+![SQL Database](./Screenshots/sql_db.png)
 
-"Employee Database" (Screenshots/staff.png)
+### 7. Employee Database Analysis
+
+![Employee Database](./Screenshots/staff.png)
+
 
 ---
 
@@ -153,8 +155,7 @@ The complete penetration testing report includes:
 - Risk analysis
 - Security recommendations
 - Evidence collected
-
-📥 "View Complete Penetration Testing Report (PDF)" (Penetration_Testing_Report.pdf)
+📥 [View Complete Penetration Testing Report (PDF)](./Penetration_Testing_Report.pdf)
 
 📚 Key Learning Outcomes
 
